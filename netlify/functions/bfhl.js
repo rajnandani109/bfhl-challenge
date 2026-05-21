@@ -27,14 +27,14 @@ function isPrime(num) {
 }
 
 // GET method endpoint
-app.get('/bfhl', (req, res) => {
+app.get(['/', '/bfhl', '/.netlify/functions/bfhl'], (req, res) => {
   res.status(200).json({
     operation_code: 1
   });
 });
 
 // POST method endpoint
-app.post('/bfhl', (req, res) => {
+app.post(['/', '/bfhl', '/.netlify/functions/bfhl'], (req, res) => {
   try {
     const { data, file_b64 } = req.body;
 
