@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/bfhl"
+  to = "/.netlify/functions/bfhl"
+  status = 200
